@@ -1,0 +1,121 @@
+.thumbnail {
+  width: 100%;
+  border-radius: 11px; /* normal rounded thumbnail */
+  transition: border-radius 0.25s ease; 
+  transform:0.252 ease;
+}
+
+
+    .video-title{ 
+     margin-top: 0; 
+     font-size: 14px;
+     font-weight: 500;
+     line-height: 18px;
+     margin-bottom: 10px;
+     color: var(--text-color);
+    }
+
+
+.video-info-grid {  
+  display: grid;
+  grid-template-columns: 50px 1fr;
+  column-gap: 10px;
+  align-items: start;
+}
+
+    .profile-picture {
+    width: 36px; /* Fix width */
+    border-radius: 50px;
+}
+    .thumbnail-row{ 
+     margin-bottom: 8px;
+	 position: relative;
+	 
+    }
+
+    .video-author,
+    .video-stats{
+      font-size: 13px;
+      color: var(--secondary-text-color);
+      line-height: 13px;
+    }
+
+    .video-author{
+      margin-bottom: 4px;
+    }
+    .video-author:hover{
+      text-decoration: underline;
+    }
+
+.video-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  column-gap: 16px;
+  row-gap: 40px;
+}
+
+.video-preview {
+  position: relative;
+  overflow: visible;
+  cursor: pointer;
+}
+
+.hover-bg {
+  position: absolute;
+  top: -10px;
+  left: -10px;
+  right: -10px;
+  bottom: -21px;
+
+  background: rgba(0, 0, 0, 0.06); /* light grey hover for white pages */
+  border-radius: 14px;
+
+  opacity: 0;
+  transform: scale(0.97);
+  transition: opacity 0.25s ease, transform 0.25s ease, border-radius 0.25s ease;
+  
+
+  z-index: 1;
+}
+
+.video-preview:hover .hover-bg {
+  opacity: 1;
+  transform: scale(1);
+}
+
+.thumbnail-row,
+.video-info-grid {
+  position: relative;
+  z-index: 2;
+}
+.video-preview:hover .thumbnail {
+  border-radius: 0; 
+   transform: scale(1);
+}
+/* Medium screens (tablet) → 2 videos */
+@media (max-width: 900px) {
+  .video-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Small screens (mobile) → 1 video */
+@media (max-width: 600px) {
+  .video-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+    .video-time {
+	 font-family: Roboto, Arial;
+	 font-size: 12px;
+	 font-weight: 500;
+	padding: 4px;
+	 border-radius: 2px;
+	 background-color: black;
+	 color: white;
+	 position: absolute;
+	 bottom: 10px;
+	 right: 8px;
+
+    }

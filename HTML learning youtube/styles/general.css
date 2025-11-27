@@ -1,0 +1,33 @@
+/* Dark mode for devices that prefer it */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg-color: #181818;
+    --text-color: #ffffff;
+  }
+}
+
+:root {
+  --bg-color: #ffffff;
+  --text-color: #000000;
+}
+ 
+.html {
+  --bg-color: #181818;
+  --text-color: #ffffff;
+}
+
+p { 
+    font-family: Roboto, Arial;
+    margin-top: 0;
+    margin-bottom: auto;
+    }
+body {
+  margin: 0;
+  padding-top: 100px;
+  padding-left: 96px;
+  padding-right: 24px;
+  padding-bottom: 80px;
+  color: var(--text-color);
+  transition: background-color 0.25s, color 0.25s;
+}
+
